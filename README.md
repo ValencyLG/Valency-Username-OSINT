@@ -8,7 +8,7 @@ It uses predefined profile URL patterns and concurrent HTTP requests to check mu
 
 ## Features
 
-- Checks 50 predefined platforms
+- Checks 51 predefined platforms
 - Concurrent requests using `ThreadPoolExecutor`
 - Configurable request timeout
 - URL-safe username handling

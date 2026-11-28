@@ -80,7 +80,7 @@ cd Easy-OSINT
 Run the script:
 
 ```bash
-python username_checker.py
+python easyosint.py
 ```
 
 Enter the username when prompted.

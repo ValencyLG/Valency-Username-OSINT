@@ -66,13 +66,13 @@ All modules used by the project are included in the Python standard library.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/ValencyLG/Easy-OSINT.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd YOUR-REPOSITORY
+cd Easy-OSINT
 ```
 
 ## Usage
